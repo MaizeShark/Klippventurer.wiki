@@ -28,7 +28,7 @@ Step 1: Unplug your printer. Carefully turn the printer upside down on a soft su
 
 Step 2: Locate the pads in the diagram (Wiring-diagram.png), apply flux, then tin the pads.
 
-![wiring diagram](https://github.com/synthread/Klippventurer/blob/main/images/Wiring-diagram.png)
+![wiring diagram](https://github.com/synthread/Klippventurer/blob/main/images/adv3-diagram.png)
 
 Step 3: Solder your wires to the pads as indicated. Make sure all wires are long enough to connect to your Pi, about 10cm or 4in. Strip both ends before soldering to make your life easier later (about 2mm on each end) You should connect the following to your printer's mainboard:
 + one wire to TX (white)
