@@ -8,7 +8,9 @@ If your printer is a rebrand, its compatibility is likely to be the same as its 
 ***
 |Printer|Printing|Easy Installer|Pin table|Thermistor Calibration|Display|Touch|Filament Runout|Camera|
 |---|---|---|---|---|---|---|---|---|
-|Adventurer 3|✅|⏰|✅|⏰|⏰|⏰|⏰|⏰|
+|Adventurer 3*|✅|⏰|✅|⏰|⏰|⏰|⏰|⏰|
 |Adventurer 4|⚠️|⏰|⏰|⚠️|⚠️|⚠️|⚠️|⚠️|
 
 ✅Completed ⠀⠀ ⏰In Progress ⠀⠀ ⚠️Not yet Working ⠀⠀ ❌Not planned or lacks hardware feature
+
+"Adventurer 3" Includes the Adventurer 3C, Lite, Pro, Bresser Rex, Arcelik PT1000, MonoPrice Voxel, and likely any other printer based on the SZ16 mainboard.
