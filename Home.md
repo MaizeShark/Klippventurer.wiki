@@ -19,4 +19,4 @@ If your printer is a rebrand, its compatibility is likely to be the same as its 
 
 # Select Printer for Install Instructions
 
-[<img src="https://github.com/synthread/Klippventurer/blob/main/images/klippventurer.svg" width="250"/>](https://github.com/synthread/Klippventurer/wiki/Adventurer-3-Installation)
+[<img src="https://github.com/synthread/Klippventurer/blob/main/images/adventurer-3.svg" width="250"/>](https://github.com/synthread/Klippventurer/wiki/Adventurer-3-Installation)
