@@ -13,4 +13,5 @@ If your printer is a rebrand, its compatibility is likely to be the same as its 
 
 ✅Completed ⠀⠀ ⏰In Progress ⠀⠀ ⚠️Not yet Working ⠀⠀ ❌Not planned or lacks hardware feature
 
-"Adventurer 3" Includes the Adventurer 3C, Lite, Pro, Bresser Rex, Arcelik PT1000, MonoPrice Voxel, and likely any other printer based on the SZ16 mainboard.
+>**Note:**
+    "Adventurer 3" Includes the Adventurer 3C, Lite, and Pro, as well as rebrands such as the Bresser Rex, Arçelik PT1000, MonoPrice Voxel, and likely any other printer based on the SZ16 mainboard.
