@@ -37,8 +37,7 @@ Step 3: Solder your wires to the pads as indicated. Make sure all wires are long
 + one wire to DFU (purple)
 + one wire to VCC (red)
 + one wire to GND (black)
-+ one solder blob bridging the RST pad to the GND pad next to it (blue)
-    OR use a very short piece of wire to create the bridge if you prefer, or have difficulty bridging the pads with a blob
++ one short wire bridge CS (blue)
 
 # Part 2 - Prepare The Pi 🪛
 
