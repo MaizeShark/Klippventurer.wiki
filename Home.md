@@ -16,3 +16,7 @@ If your printer is a rebrand, its compatibility is likely to be the same as its 
 
 >**Note:**
     "Adventurer 3" Includes the Adventurer 3C, Lite, and Pro, as well as rebrands such as the Bresser Rex, Arçelik PT1000, MonoPrice Voxel, and likely any other printer based on the SZ16 mainboard.
+
+# Select Printer for Install Instructions
+
+[<img src="https://github.com/synthread/Klippventurer/blob/main/images/klippventurer.svg" width="250"/>](https://github.com/synthread/Klippventurer/wiki/Adventurer-3-Installation)
