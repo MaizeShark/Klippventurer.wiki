@@ -10,6 +10,7 @@ If your printer is a rebrand, its compatibility is likely to be the same as its 
 |---|---|---|---|---|---|---|---|---|
 |Adventurer 3*|✅|⏰|✅|⏰|⏰|⏰|⏰|⏰|
 |Adventurer 4|⚠️|⏰|⏰|⚠️|⚠️|⚠️|⚠️|⚠️|
+|Creator Pro 2|⚠️|⚠️|⚠️|⚠️|⚠️|⚠️|❌|❌|
 
 ✅Completed ⠀⠀ ⏰In Progress ⠀⠀ ⚠️Not yet Working ⠀⠀ ❌Not planned or lacks hardware feature
 
