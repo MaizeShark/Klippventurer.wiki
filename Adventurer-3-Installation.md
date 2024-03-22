@@ -1,3 +1,11 @@
+> [!CAUTION]
+> You should be familiar with installing and configuring Klipper before attempting this.
+> You are solely responsible for any damage caused by following any part of this guide.
+
+> [!WARNING]
+> This guide will soon be deprecated as this install method is considered to be in an ALPHA testing state.
+> Public testing for the BETA install method will be beginning soon, join our Discord to keep up to date with announcements.
+
 ### You will need:  
 
 + very basic soldering skills
