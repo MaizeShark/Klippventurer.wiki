@@ -1,3 +1,4 @@
+# Instructions
 Reverting your printer to stock firmware is easy. Simply remove your wires from the mainboard, remove the Pi mount, and power on the printer. After a short wait on the splash screen, you should be greeted by a prompt asking if you want to retry the "update". This will reinstall the factory firmware on the microcontroller and restart the printer.
 
 # Troubleshooting
