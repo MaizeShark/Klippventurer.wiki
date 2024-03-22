@@ -6,11 +6,15 @@ See the compatibility chart for printer and feature support.
 If your printer is a rebrand, its compatibility is likely to be the same as its FlashForge counterpart.
 
 ***
-|Printer|Printing|Easy Installer|Pin table|Thermistor Calibration|Display|Touch|Filament Runout|Camera|
-|---|---|---|---|---|---|---|---|---|
-|Adventurer 3*|✅|⏰|✅|⏰|⏰|⏰|⏰|⏰|
-|Adventurer 4|⚠️|⏰|⏰|⚠️|⚠️|⚠️|⚠️|⚠️|
-|Creator Pro 2|⚠️|⚠️|⚠️|⚠️|⚠️|⚠️|❌|❌|
+|Printer|Printing|Easy Installer|Pin table|Printer.cfg|Thermistor Calibration|Display|Touch|Filament Runout|Camera|
+|---|---|---|---|---|---|---|---|---|---|
+|Adventurer 3/Pro*|✅|⏰|✅|✅|⏰|⏰|⏰|⏰|⏰|
+|Adventurer 3 Pro 2|❓|⏰|❓|❓|⏰|⚠️|⚠️|⚠️|⚠️|
+|Adventurer 4|⚠️|⏰|⚠️|⚠️|⏰|⚠️|⚠️|⚠️|⚠️|
+|Adventurer 5M/Pro|⚠️|⚠️|✅|⚠️|⚠️|⚠️|⚠️|⚠️|⚠️|
+|Creator Pro 2|⚠️|⚠️|❓|⚠️|⚠️|⚠️|⚠️|❌|❌|
+|Creator 3/Pro |⚠️|⏰|⚠️|⚠️|⚠️|⚠️|⚠️|❌|❌|
+
 
 ✅Completed ⠀⠀ ⏰In Progress ⠀⠀ ⚠️Not yet Working ⠀⠀ ❌Not planned or lacks hardware feature
 
