@@ -14,7 +14,7 @@
 + solder (preferably SnPb or SnBi solder, SnAg is harder to work with)
 + A Raspberry Pi Zero 2 W with SD card (at least 4GB, 16GB or larger recommended)
 + some wire (silicone preferred for soldered connections as the insulation won't melt)
-+ 4x M2.5 screws
++ 4x M2.5x4 screws
 + 4x M2.5 threaded heat-set inserts
 + Raspberry Pi Zero mount from the [STLs](/STLs/) folder
 #### Recommended: 
