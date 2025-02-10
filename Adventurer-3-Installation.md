@@ -6,6 +6,9 @@
 > This guide will soon be deprecated as this install method is considered to be in an ALPHA testing state.
 > Public testing for the BETA install method will be beginning soon, join our Discord to keep up to date with announcements.
 
+> [!WARNING]
+> CHECK your microcontroller brand before attempting this. It will only work on STM32, HK32, and GD32 MCUs. Nation N32 MCUs are not supported by this guide as they need to be programmed via a slightly different method. 
+
 ### You will need:  
 
 + very basic soldering skills
