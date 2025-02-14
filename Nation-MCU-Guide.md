@@ -1,7 +1,25 @@
+### You will need:  
+
++ very basic soldering skills
++ insulated wire, multiple colors preferred
++ A J-Link programmer (must support SWD). I use [this one](https://de.aliexpress.com/item/1005005796560834.html) (J-Link OB works too).
++ a soldering iron with temperature control
++ solder (preferably SnPb or SnBi solder, SnAg is harder to work with)
++ A Raspberry Pi Zero 2 W with SD card (at least 4GB, 16GB or larger recommended)
++ some wire (silicone preferred for soldered connections as the insulation won't melt)
++ 4x M2.5x4 screws
++ 4x M2.5 threaded heat-set inserts
++ Raspberry Pi Zero mount from the [STLs](../../blob/main/STLs) folder
+#### Recommended: 
++ Extruder tensioning spacer from the [STLs](../../blob/main/STLs) folder
++ paste or liquid flux
++ cotton swabs and or cotton pads (something to clean the board with)
++ alcohol or PCB cleaner
+
 # Part 1 - Get Connected 🔌
 
 
-Step 0: Print the Pi mount and (optional) extruder spacer from the [STLs](/STLs/) folder. The Pi mount is designed to be printable on Adventurer 3 without support material. PLA may not work due to the temperature of the electronics enclosure, HTPLA or higher glass transition filament (PETG, ABS, etc.) recommended.
+Step 0: Print the Pi mount and (optional) extruder spacer from the [STLs](../../blob/main/STLs) folder. The Pi mount is designed to be printable on Adventurer 3 without support material. PLA may not work due to the temperature of the electronics enclosure, HTPLA or higher glass transition filament (PETG, ABS, etc.) recommended.
 Insert the 4 threaded inserts into the Pi mount using your soldering iron with a conical tip or threaded insert tip.
 
 Optional Step: With the printer unplugged, use a hex 2.5 bit or Allen key to remove the tensioning arm from the extruder assembly behind the filament hatch. Be careful not to drop the spring into the housing of the printer, it's much less work if you don't have to fish the spring out. Install the spacer onto the spring retention peg. Reassemble the extruder. Video demonstration here: https://www.youtube.com/shorts/PZRefwOkk9g
@@ -63,7 +81,7 @@ rm ~/printer_data/config/KAMP
 
 cp -r ~/Klippventurer/config/ ~/printer_data/
 
-wget -O ~/klipper/.config https://raw.githubusercontent.com/synthread/Klippventurer-Installer/main/configs/adventurer3.config
+wget -O ~/klipper/.config https://raw.githubusercontent.com/synthread/Klippventurer/refs/heads/main/Klipper-Firmware-Configuration/N32G4xx.config
 
 cd ~/klipper && make menuconfig
 ```
@@ -77,7 +95,16 @@ sudo reboot
 ```
 Wait for the Pi to reboot, SSH back in and do
 ```bash
-sudo stm32flash -w ~/klipper/out/klipper.bin -R -i -18,23,18:-18,-23,18 /dev/ttyAMA0
+AAH
+
+wget --post-data 'accept_license_agreement=accepted&non_emb_ctr=confirmed&submit=Download+software' https://www.segger.com/downloads/jlink/JLink_Linux_arm.tgz
+tar xvf JLink_Linux_arm.tgz
+cd JLink_Linux_V646g_arm/
+sudo cp 99-jlink.rules /etc/udev/rules.d/
+sudo reboot
+```
+Wait for the Pi to reboot, SSH back in and do
+```
 ```
 You should now be able to access the Fluidd interface from your browser or Orca Slicer. If you don't get an error (warnings are fine), go ahead and unplug the printer and reinstall the bottom cover. You may need to try restarting the firmware.
 Set it back right-side-up and power it on. Reconnect to Fluidd, cross your fingers, and hit the home button! 

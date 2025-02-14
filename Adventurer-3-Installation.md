@@ -25,11 +25,11 @@
 
 # Part 0 - Identify MCU
 
-you should before you proceed check which MCU you have. To do that Carefully turn the printer upside down on a soft surface so as to not scratch the top acrylic panel. Remove the 4 screws securing the metal electronics cover. Then locate the MCU which is marked in the Picture:
+You should check which MCU you have before proceeding. To do this, carefully turn the printer upside down on a soft surface to avoid scratching the top acrylic panel. Remove the four screws securing the metal electronics cover, then locate the MCU, which is marked in the picture:
 
 ![MCU-location](images/MCU-location.png)
 
-there are several options for the MCU: STM32, HK32, GD32 and Nation N32 MCUs you really only have to watch out for the Nation MCU if you have one please instead follow this guide: [[Nation MCU Guide|Nation-MCU-Guide]]
+There are several possible MCUs: STM32, HK32, GD32, and Nation N32. The only one you need to be particularly aware of is the Nation MCU. If you have a Nation MCU, please follow this guide instead: [[Nation MCU Guide|Nation-MCU-Guide]].
 
 # Part 1 - Get Connected 🔌
 
@@ -93,9 +93,10 @@ Exit KIAUH with B then Q and do
 <!-- If not remove "rm ~/printer_data/config/KAMP" -->
 ```bash
 rm ~/printer_data/config/KAMP
+
 cp -r ~/Klippventurer/config/ ~/printer_data/
 
-wget -O ~/klipper/.config https://raw.githubusercontent.com/synthread/Klippventurer-Installer/main/configs/adventurer3.config
+wget -O ~/klipper/.config https://raw.githubusercontent.com/synthread/Klippventurer/refs/heads/main/Klipper-Firmware-Configuration/other.config
 
 cd ~/klipper && make menuconfig
 ```
@@ -113,3 +114,5 @@ sudo stm32flash -w ~/klipper/out/klipper.bin -R -i -18,23,18:-18,-23,18 /dev/tty
 ```
 You should now be able to access the Fluidd interface from your browser or Orca Slicer. If you don't get an error (warnings are fine), go ahead and unplug the printer and reinstall the bottom cover. You may need to try restarting the firmware.
 Set it back right-side-up and power it on. Reconnect to Fluidd, cross your fingers, and hit the home button! 
+
+If you now want you can now follow the guide to setup the camera and the front USB port
