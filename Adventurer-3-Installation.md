@@ -68,7 +68,8 @@ Step 2: Time to test! Plug the printer back into power, and flip the switch on. 
 Step 1: SSH into your Pi. You'll need to find the IP in your router's config page or app.
 
 Run the following commands: 
-```
+<!-- I'm not sure if you need "ln -s ~/Klipper-Adaptive-Meshing-Purging/Configuration printer_data/config/KAMP", but I’ve kept it in for now. -->
+```bash
 echo -e "enable_uart=1\ndtoverlay=miniuart-bt\ndtoverlay=disable-bt" | sudo tee -a /boot/config.txt
 
 sudo sed -e s/\ console=serial0,115200//g -i /boot/cmdline.txt
@@ -89,7 +90,9 @@ ln -s ~/Klipper-Adaptive-Meshing-Purging/Configuration printer_data/config/KAMP
 ```
 Once at the KIAUH menu, install 1) Klipper, 2) Moonraker, and 4) Fluidd. You can also install Mobileraker for mobile push notifications via the Mobileraker app. 
 Exit KIAUH with B then Q and do
-```
+<!-- If not remove "rm ~/printer_data/config/KAMP" -->
+```bash
+rm ~/printer_data/config/KAMP
 cp -r ~/Klippventurer/config/ ~/printer_data/
 
 wget -O ~/klipper/.config https://raw.githubusercontent.com/synthread/Klippventurer-Installer/main/configs/adventurer3.config
@@ -97,15 +100,15 @@ wget -O ~/klipper/.config https://raw.githubusercontent.com/synthread/Klippventu
 cd ~/klipper && make menuconfig
 ```
 press Q followed by Y. Now
-```
+```bash
 make
 ```
 and if the build completes without errors,
-```
+```bash
 sudo reboot
 ```
 Wait for the Pi to reboot, SSH back in and do
-```
+```bash
 sudo stm32flash -w ~/klipper/out/klipper.bin -R -i -18,23,18:-18,-23,18 /dev/ttyAMA0
 ```
 You should now be able to access the Fluidd interface from your browser or Orca Slicer. If you don't get an error (warnings are fine), go ahead and unplug the printer and reinstall the bottom cover. You may need to try restarting the firmware.
