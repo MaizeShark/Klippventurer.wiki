@@ -6,9 +6,6 @@
 > This guide will soon be deprecated as this install method is considered to be in an ALPHA testing state.
 > Public testing for the BETA install method will be beginning soon, join our Discord to keep up to date with announcements.
 
-> [!WARNING]
-> CHECK your microcontroller brand before attempting this. It will only work on STM32, HK32, and GD32 MCUs. Nation N32 MCUs are not supported by this guide as they need to be programmed via a slightly different method. 
-
 ### You will need:  
 
 + very basic soldering skills
@@ -25,6 +22,14 @@
 + paste or liquid flux
 + cotton swabs and or cotton pads (something to clean the board with)
 + alcohol or PCB cleaner
+
+# Part 0 - Identify MCU
+
+you should before you proceed check which MCU you have. To do that Carefully turn the printer upside down on a soft surface so as to not scratch the top acrylic panel. Remove the 4 screws securing the metal electronics cover. Then locate the MCU which is marked in the Picture:
+
+![MCU](images/DSC_0878_%20(Mittel).png)
+
+there are several options for the MCU: STM32, HK32, GD32 and Nation N32 MCUs you really only have to watch out for the Nation MCU if you have one please instead follow this guide: [[Nation MCU Guide|Nation-MCU-Guide]]
 
 # Part 1 - Get Connected 🔌
 
