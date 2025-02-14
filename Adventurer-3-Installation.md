@@ -27,7 +27,7 @@
 
 you should before you proceed check which MCU you have. To do that Carefully turn the printer upside down on a soft surface so as to not scratch the top acrylic panel. Remove the 4 screws securing the metal electronics cover. Then locate the MCU which is marked in the Picture:
 
-![MCU](images/DSC_0878_%20(Mittel).png)
+![MCU-location](images/MCU-location.png)
 
 there are several options for the MCU: STM32, HK32, GD32 and Nation N32 MCUs you really only have to watch out for the Nation MCU if you have one please instead follow this guide: [[Nation MCU Guide|Nation-MCU-Guide]]
 
@@ -37,7 +37,7 @@ there are several options for the MCU: STM32, HK32, GD32 and Nation N32 MCUs you
 Step 0: Print the Pi mount and (optional) extruder spacer from the [STLs](/STLs/) folder. The Pi mount is designed to be printable on Adventurer 3 without support material. PLA may not work due to the temperature of the electronics enclosure, HTPLA or higher glass transition filament (PETG, ABS, etc.) recommended.
 Insert the 4 threaded inserts into the Pi mount using your soldering iron with a conical tip or threaded insert tip.
 
-Optional Step: With the printer unplugged, use a hex 2.5 bit or Allen key to remove the tensioning arm from the extruder assembly behind the filament hatch. Be careful not to drop the spring into the housing of the printer, it's much less work if you don't have to fish the spring out. Install the spacer onto the spring retention peg. Reassemble the extruder. Video demonstration here: https://www.youtube.com/watch?v=EVRpLRKePUk
+Optional Step: With the printer unplugged, use a hex 2.5 bit or Allen key to remove the tensioning arm from the extruder assembly behind the filament hatch. Be careful not to drop the spring into the housing of the printer, it's much less work if you don't have to fish the spring out. Install the spacer onto the spring retention peg. Reassemble the extruder. Video demonstration here: https://www.youtube.com/shorts/PZRefwOkk9g
 This will improve the maximum flow rate significantly, and coupled with the increased extruder motor torque in Klipper, massively reduces or eliminates the clicking extruder issue.
 
 Step 1: Unplug your printer. Carefully turn the printer upside down on a soft surface so as to not scratch the top acrylic panel. Remove the 4 screws securing the metal electronics cover. You may choose to remove the board from the printer and place it on your work surface to make soldering easier. If you do, you'll need to remove the glue covering the MHF micro-coax Wi-Fi antenna cable, unplug all connectors, and remove all 4 screws securing the board.
@@ -80,7 +80,9 @@ cd ~ && git clone https://github.com/dw-0/kiauh.git
 git clone https://github.com/kyleisah/Klipper-Adaptive-Meshing-Purging.git
 
 git clone https://github.com/synthread/Klippventurer.git
-    
+
+mkdir -p ~/printer_data/config/
+
 ln -s ~/Klipper-Adaptive-Meshing-Purging/Configuration printer_data/config/KAMP
 
 ./kiauh/kiauh.sh
