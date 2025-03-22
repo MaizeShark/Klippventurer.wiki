@@ -6,6 +6,11 @@
 > This guide will soon be deprecated as this install method is considered to be in an ALPHA testing state.
 > Public testing for the BETA install method will be beginning soon, join our Discord to keep up to date with announcements.
 
+> [!WARNING]
+> CHECK your microcontroller brand before attempting this. It will only work on STM32, HK32, and GD32 MCUs.
+> Nation N32 MCUs are not supported by this guide as they need to be programmed via a slightly different method. (WIP)
+
+
 ### You will need:  
 
 + very basic soldering skills
@@ -22,14 +27,6 @@
 + paste or liquid flux
 + cotton swabs and or cotton pads (something to clean the board with)
 + alcohol or PCB cleaner
-
-# Part 0 - Identify MCU
-
-You should check which MCU you have before proceeding. To do this, carefully turn the printer upside down on a soft surface to avoid scratching the top acrylic panel. Remove the four screws securing the metal electronics cover, then locate the MCU, which is marked in the picture:
-
-![MCU-location](images/MCU-location.png)
-
-There are several possible MCUs: STM32, HK32, GD32, and Nation N32. The only one you need to be particularly aware of is the Nation MCU. If you have a Nation MCU, please follow this guide instead: [[Nation MCU Guide|Nation-MCU-Guide]].
 
 # Part 1 - Get Connected 🔌
 
@@ -114,5 +111,3 @@ sudo stm32flash -w ~/klipper/out/klipper.bin -R -i -18,23,18:-18,-23,18 /dev/tty
 ```
 You should now be able to access the Fluidd interface from your browser or Orca Slicer. If you don't get an error (warnings are fine), go ahead and unplug the printer and reinstall the bottom cover. You may need to try restarting the firmware.
 Set it back right-side-up and power it on. Reconnect to Fluidd, cross your fingers, and hit the home button! 
-
-If you now want you can now follow the guide to setup the camera and the front USB port
