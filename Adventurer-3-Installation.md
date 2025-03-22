@@ -93,7 +93,7 @@ rm ~/printer_data/config/KAMP
 
 cp -r ~/Klippventurer/config/ ~/printer_data/
 
-wget -O ~/klipper/.config https://raw.githubusercontent.com/synthread/Klippventurer/refs/heads/main/Klipper-Firmware-Configuration/other.config
+wget -O ~/klipper/.config https://raw.githubusercontent.com/synthread/Klippventurer-Installer/main/configs/adventurer3.config
 
 cd ~/klipper && make menuconfig
 ```
