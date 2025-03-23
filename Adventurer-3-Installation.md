@@ -21,9 +21,9 @@
 + some wire (silicone preferred for soldered connections as the insulation won't melt)
 + 4x M2.5x4 screws
 + 4x M2.5 threaded heat-set inserts
-+ Raspberry Pi Zero mount from the [STLs](../../blob/main/STLs) folder
++ Raspberry Pi Zero mount from the [STLs](../blob/main/STLs) folder
 #### Recommended: 
-+ Extruder tensioning spacer from the [STLs](../../blob/main/STLs) folder
++ Extruder tensioning spacer from the [STLs](../blob/main/STLs) folder
 + paste or liquid flux
 + cotton swabs and or cotton pads (something to clean the board with)
 + alcohol or PCB cleaner
@@ -31,7 +31,7 @@
 # Part 1 - Get Connected 🔌
 
 
-Step 0: Print the Pi mount and (optional) extruder spacer from the [STLs](../../blob/main/STLs) folder. The Pi mount is designed to be printable on Adventurer 3 without support material. PLA may not work due to the temperature of the electronics enclosure, HTPLA or higher glass transition filament (PETG, ABS, etc.) recommended.
+Step 0: Print the Pi mount and (optional) extruder spacer from the [STLs](../blob/main/STLs) folder. The Pi mount is designed to be printable on Adventurer 3 without support material. PLA may not work due to the temperature of the electronics enclosure, HTPLA or higher glass transition filament (PETG, ABS, etc.) recommended.
 Insert the 4 threaded inserts into the Pi mount using your soldering iron with a conical tip or threaded insert tip.
 
 Optional Step: With the printer unplugged, use a hex 2.5 bit or Allen key to remove the tensioning arm from the extruder assembly behind the filament hatch. Be careful not to drop the spring into the housing of the printer, it's much less work if you don't have to fish the spring out. Install the spacer onto the spring retention peg. Reassemble the extruder. Video demonstration here: https://www.youtube.com/shorts/PZRefwOkk9g
